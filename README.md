@@ -1,4 +1,6 @@
 # Mode-characteristics-of-optical-fiber
+# SHIYAM KUMAR S 
+# 212223060260
 # AIM
 To study the mode characteristics of fiber optic cable and observe the lower order Linearly Polarized (LP) modes.
 
@@ -35,8 +37,9 @@ To study the mode characteristics of fiber optic cable and observe the lower ord
 # Observation and Calculation
 <img width="442" height="136" alt="image" src="https://github.com/user-attachments/assets/3d0b54ac-b870-412c-9344-ef34bda44f69" />
 
+<img width="1530" height="1432" alt="image" src="https://github.com/user-attachments/assets/a1470b5a-5b66-4318-a2c6-aa0725846e63" />
 
 ---
 
 # Result
-
+Thus mode characteristics of fiber optical studied and lower LP modules (LP11,LP21) were observed confirms.The existence of distinct guided modes in this fiber.
